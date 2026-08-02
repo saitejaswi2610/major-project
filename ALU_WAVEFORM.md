@@ -8,6 +8,7 @@
 ## Simulation Waveform
 
 
+<img width="1313" height="269" alt="image" src="https://github.com/user-attachments/assets/70a65d24-bb0e-4cd3-8101-054915c567ed" />
 
 <!-- Replace YOUR_ALU_IMAGE_URL_HERE with the actual GitHub image URL after uploading -->
 
