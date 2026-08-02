@@ -7,7 +7,7 @@
 
 ## Simulation Waveform
 
-![ALU Simulation Waveform](https://github.com/user-attachments/assets/YOUR_ALU_IMAGE_URL_HERE)
+
 
 <!-- Replace YOUR_ALU_IMAGE_URL_HERE with the actual GitHub image URL after uploading -->
 
